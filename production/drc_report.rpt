@@ -1,0 +1,943 @@
+** Drc report for mp3_player.kicad_pcb **
+** Created on 2026-12-19T11:04:43 **
+** Report includes: Errors, Warnings **
+
+** Found 216 DRC violations **
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(166.4750 mm, 70.2125 mm): Дорожка [/3. Микроконтроллер STM32H7A3RGT6/BOOT0] на F.Cu, длина 0.0088 mm
+[silk_edge_clearance]: Шелкография обрезана контуром платы (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(123.4600 mm, 68.9600 mm): Прямоугольник на Edge.Cuts
+    @(141.3000 mm, 142.0000 mm): Сегмент от J1 на F.Silkscreen
+[silk_edge_clearance]: Шелкография обрезана контуром платы (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(123.4600 mm, 68.9600 mm): Прямоугольник на Edge.Cuts
+    @(141.3000 mm, 143.9000 mm): Сегмент от J1 на F.Silkscreen
+[silk_edge_clearance]: Шелкография обрезана контуром платы (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(123.4600 mm, 68.9600 mm): Прямоугольник на Edge.Cuts
+    @(150.7000 mm, 142.0000 mm): Сегмент от J1 на F.Silkscreen
+[silk_edge_clearance]: Шелкография обрезана контуром платы (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0100 mm)
+    Rule: 14_silk_clearance; warning
+    @(123.4600 mm, 68.9600 mm): Прямоугольник на Edge.Cuts
+    @(123.5300 mm, 111.3800 mm): Сегмент от J3 на F.Silkscreen
+[silk_edge_clearance]: Шелкография обрезана контуром платы (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0100 mm)
+    Rule: 14_silk_clearance; warning
+    @(123.4600 mm, 68.9600 mm): Прямоугольник на Edge.Cuts
+    @(123.5300 mm, 116.6200 mm): Сегмент от J3 на F.Silkscreen
+[silk_edge_clearance]: Шелкография обрезана контуром платы (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0100 mm)
+    Rule: 14_silk_clearance; warning
+    @(123.4600 mm, 68.9600 mm): Прямоугольник на Edge.Cuts
+    @(125.5300 mm, 116.6200 mm): Сегмент от J3 на F.Silkscreen
+[text_thickness]: Толщина текста вне допустимого диапазона (символы шрифта TrueType имеют недостаточную толщину штриха)
+    Rule: толщина текста шелкографии из настроек ограничений платы; warning
+    @(143.5000 mm, 77.2500 mm): Надпись на плате 'Channels: 2 (stereo)
+Data bit depth: 16, 24, 32 bits
+Sampling frequency: 8-384 kHz
+Audio formats (DAC input): I2S and Left-Justified
+Dynamic range: 112 dB
+SNR: 112 dB
+THD+N: -93 dB' на B.Silkscreen
+[text_height]: Высота текста вне допустимого диапазона (высота текста шелкографии из настроек ограничений платы мин. высота 0.8000 mm; текущая 0.5000 mm)
+    Rule: высота текста шелкографии из настроек ограничений платы; warning
+    @(143.5000 mm, 77.2500 mm): Надпись на плате 'Channels: 2 (stereo)
+Data bit depth: 16, 24, 32 bits
+Sampling frequency: 8-384 kHz
+Audio formats (DAC input): I2S and Left-Justified
+Dynamic range: 112 dB
+SNR: 112 dB
+THD+N: -93 dB' на B.Silkscreen
+[text_thickness]: Толщина текста вне допустимого диапазона (символы шрифта TrueType имеют недостаточную толщину штриха)
+    Rule: толщина текста шелкографии из настроек ограничений платы; warning
+    @(151.2500 mm, 77.2500 mm): Надпись на плате 'Output level: 2.1 VRMS (line level, 3.5 mm stereo jack)
+DAC: PCM5102A
+Processor: STM32H7A3RGT6, Arm Cortex-M7, up to 280 MHz
+Memory: 1 MB flash, 1.4 MB RAM
+Storage: microSD card (4-bit SDMMC), card detect
+Display: 0.96" ST7735, 80×160, SPI
+Controls: 4 buttons (Prev, Play, Next, Mode) + BOOT button
+Power switch: slide switch' на B.Silkscreen
+[text_height]: Высота текста вне допустимого диапазона (высота текста шелкографии из настроек ограничений платы мин. высота 0.8000 mm; текущая 0.5000 mm)
+    Rule: высота текста шелкографии из настроек ограничений платы; warning
+    @(151.2500 mm, 77.2500 mm): Надпись на плате 'Output level: 2.1 VRMS (line level, 3.5 mm stereo jack)
+DAC: PCM5102A
+Processor: STM32H7A3RGT6, Arm Cortex-M7, up to 280 MHz
+Memory: 1 MB flash, 1.4 MB RAM
+Storage: microSD card (4-bit SDMMC), card detect
+Display: 0.96" ST7735, 80×160, SPI
+Controls: 4 buttons (Prev, Play, Next, Mode) + BOOT button
+Power switch: slide switch' на B.Silkscreen
+[text_thickness]: Толщина текста вне допустимого диапазона (символы шрифта TrueType имеют недостаточную толщину штриха)
+    Rule: толщина текста шелкографии из настроек ограничений платы; warning
+    @(169.5000 mm, 111.0000 mm): Надпись на плате 'USB: USB-C, USB 2.0 Full-Speed (12 Mbit/s), charging and USB drive mode
+USB protection: ESD protection (USBLC6-2SC6)
+Battery: Li-ion 3.7 V, JST PH 2.0 connector
+Charger: TP4056, charge current about 580 mA
+Battery protection: overcharge, over-discharge, short circuit (DW01A + FS8205A)
+Low battery shutdown: about 3.4 V (software)
+Battery voltage monitoring: via ADC
+Supply: 3.3 V (ME6211) + separate low-noise 3.3 V for DAC (LP5907)
+PCB: 50 × 75 mm, 2 layers' на B.Silkscreen
+[text_height]: Высота текста вне допустимого диапазона (высота текста шелкографии из настроек ограничений платы мин. высота 0.8000 mm; текущая 0.5000 mm)
+    Rule: высота текста шелкографии из настроек ограничений платы; warning
+    @(169.5000 mm, 111.0000 mm): Надпись на плате 'USB: USB-C, USB 2.0 Full-Speed (12 Mbit/s), charging and USB drive mode
+USB protection: ESD protection (USBLC6-2SC6)
+Battery: Li-ion 3.7 V, JST PH 2.0 connector
+Charger: TP4056, charge current about 580 mA
+Battery protection: overcharge, over-discharge, short circuit (DW01A + FS8205A)
+Low battery shutdown: about 3.4 V (software)
+Battery voltage monitoring: via ADC
+Supply: 3.3 V (ME6211) + separate low-noise 3.3 V for DAC (LP5907)
+PCB: 50 × 75 mm, 2 layers' на B.Silkscreen
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0298 mm)
+    Rule: 14_silk_clearance; warning
+    @(125.6825 mm, 100.2250 mm): Сегмент от SW4 на F.Silkscreen
+    @(126.3925 mm, 98.5250 mm): Поле обозначения SW4
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0298 mm)
+    Rule: 14_silk_clearance; warning
+    @(125.6425 mm, 84.6850 mm): Сегмент от SW5 на F.Silkscreen
+    @(126.3525 mm, 82.9850 mm): Поле обозначения SW5
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0298 mm)
+    Rule: 14_silk_clearance; warning
+    @(165.4750 mm, 71.8925 mm): Поле обозначения SW6
+    @(163.7750 mm, 71.1825 mm): Сегмент от SW6 на F.Silkscreen
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0841 mm)
+    Rule: 14_silk_clearance; warning
+    @(170.0000 mm, 139.0400 mm): Поле обозначения J4
+    @(171.0000 mm, 138.3500 mm): Поле обозначения REF**
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0976 mm)
+    Rule: 14_silk_clearance; warning
+    @(148.1406 mm, 108.5100 mm): Сегмент от C32 на F.Silkscreen
+    @(148.0100 mm, 109.0251 mm): Поле обозначения C27
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(165.2600 mm, 120.0600 mm): Сегмент от D2 на F.Silkscreen
+    @(163.0000 mm, 120.5700 mm): Поле обозначения R11
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0420 mm)
+    Rule: 14_silk_clearance; warning
+    @(163.0000 mm, 120.5700 mm): Поле обозначения R11
+    @(163.7400 mm, 120.0600 mm): Сегмент от D2 на F.Silkscreen
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(173.1475 mm, 102.2950 mm): Сегмент от SW2 на F.Silkscreen
+    @(171.0000 mm, 102.8500 mm): Поле обозначения REF**
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(163.0000 mm, 120.5700 mm): Поле обозначения R11
+    @(164.5000 mm, 120.9000 mm): Поле обозначения D2
+[silk_over_copper]: Шелкография обрезана паяльной маской (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0102 mm)
+    Rule: 14_silk_clearance; warning
+    @(148.0100 mm, 109.0251 mm): Поле обозначения C27
+    @(148.7750 mm, 108.0000 mm): Конт. пл. 1 [/4. ЦАП PCM5102A и выход на наушники/DAC_CAPP] от C32 на F.Cu
+[silk_over_copper]: Шелкография обрезана паяльной маской (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(148.0100 mm, 109.0251 mm): Поле обозначения C27
+    @(147.2250 mm, 108.0000 mm): Конт. пл. 2 [/4. ЦАП PCM5102A и выход на наушники/DAC_CAPM] от C32 на F.Cu
+[silk_over_copper]: Шелкография обрезана паяльной маской (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(171.0000 mm, 102.8500 mm): Поле обозначения REF**
+    @(169.7575 mm, 101.9450 mm): PTH конт. пл. [<no net>] у SW2
+[silk_over_copper]: Шелкография обрезана паяльной маской (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0960 mm)
+    Rule: 14_silk_clearance; warning
+    @(164.5000 mm, 120.9000 mm): Поле обозначения D2
+    @(163.8250 mm, 122.0000 mm): Конт. пл. 2 [/2. Питание: VSYS, выключатель, стабилизаторы 3.3 В/EN_USB] от R11 на F.Cu
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0548 mm)
+    Rule: 14_silk_clearance; warning
+    @(135.5400 mm, 98.9700 mm): Поле обозначения R16
+    @(137.0200 mm, 98.2700 mm): Прямоугольник от R16 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0548 mm)
+    Rule: 14_silk_clearance; warning
+    @(145.9700 mm, 98.5400 mm): Поле обозначения C19
+    @(145.2700 mm, 97.0600 mm): Прямоугольник от C19 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0548 mm)
+    Rule: 14_silk_clearance; warning
+    @(132.5400 mm, 89.9300 mm): Поле обозначения C20
+    @(134.0200 mm, 89.2300 mm): Прямоугольник от C20 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0548 mm)
+    Rule: 14_silk_clearance; warning
+    @(151.4700 mm, 89.5400 mm): Поле обозначения R15
+    @(150.7700 mm, 88.0600 mm): Прямоугольник от R15 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0548 mm)
+    Rule: 14_silk_clearance; warning
+    @(142.5400 mm, 77.9900 mm): Поле обозначения Y1
+    @(144.6400 mm, 77.2900 mm): Прямоугольник от Y1 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0548 mm)
+    Rule: 14_silk_clearance; warning
+    @(132.5000 mm, 77.4300 mm): Поле обозначения R14
+    @(133.9800 mm, 76.7300 mm): Прямоугольник от R14 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(142.5000 mm, 107.0000 mm): Поле обозначения C25
+    @(143.0200 mm, 107.2700 mm): Прямоугольник от C33 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0548 mm)
+    Rule: 14_silk_clearance; warning
+    @(151.4700 mm, 85.5400 mm): Поле обозначения C16
+    @(150.7700 mm, 84.0600 mm): Прямоугольник от C16 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0548 mm)
+    Rule: 14_silk_clearance; warning
+    @(154.4300 mm, 85.5000 mm): Поле обозначения FB1
+    @(153.7300 mm, 84.0200 mm): Прямоугольник от FB1 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(146.0000 mm, 134.3550 mm): Поле обозначения J1
+    @(140.6800 mm, 134.7300 mm): Сегмент от J1 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0548 mm)
+    Rule: 14_silk_clearance; warning
+    @(150.5000 mm, 133.7000 mm): Поле обозначения Q2
+    @(151.4000 mm, 133.0000 mm): Сегмент от Q2 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0548 mm)
+    Rule: 14_silk_clearance; warning
+    @(145.5000 mm, 131.4300 mm): Поле обозначения R4
+    @(146.9800 mm, 130.7300 mm): Прямоугольник от R4 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0548 mm)
+    Rule: 14_silk_clearance; warning
+    @(145.5000 mm, 128.4300 mm): Поле обозначения R3
+    @(146.9800 mm, 127.7300 mm): Прямоугольник от R3 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0548 mm)
+    Rule: 14_silk_clearance; warning
+    @(169.4300 mm, 129.0000 mm): Поле обозначения R21
+    @(168.7300 mm, 127.5200 mm): Прямоугольник от R21 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0714 mm)
+    Rule: 14_silk_clearance; warning
+    @(169.4300 mm, 129.0000 mm): Поле обозначения R21
+    @(170.0562 mm, 127.9100 mm): Сегмент от SW1 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0714 mm)
+    Rule: 14_silk_clearance; warning
+    @(169.4300 mm, 129.0000 mm): Поле обозначения R21
+    @(170.0562 mm, 127.9100 mm): Сегмент от SW1 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0548 mm)
+    Rule: 14_silk_clearance; warning
+    @(171.0000 mm, 133.3900 mm): Поле обозначения C36
+    @(172.4800 mm, 132.6900 mm): Прямоугольник от C36 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0548 mm)
+    Rule: 14_silk_clearance; warning
+    @(171.0000 mm, 136.3900 mm): Поле обозначения C35
+    @(172.4800 mm, 135.6900 mm): Прямоугольник от C35 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0548 mm)
+    Rule: 14_silk_clearance; warning
+    @(126.5000 mm, 121.9050 mm): Поле обозначения R5
+    @(127.9800 mm, 121.2050 mm): Прямоугольник от R5 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0548 mm)
+    Rule: 14_silk_clearance; warning
+    @(126.5000 mm, 125.4300 mm): Поле обозначения C1
+    @(127.9800 mm, 124.7300 mm): Прямоугольник от C1 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0548 mm)
+    Rule: 14_silk_clearance; warning
+    @(158.0000 mm, 116.4300 mm): Поле обозначения C8
+    @(159.4800 mm, 115.7300 mm): Прямоугольник от C8 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0548 mm)
+    Rule: 14_silk_clearance; warning
+    @(160.4700 mm, 129.0000 mm): Поле обозначения R23
+    @(159.7700 mm, 127.5200 mm): Прямоугольник от R23 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0548 mm)
+    Rule: 14_silk_clearance; warning
+    @(166.4300 mm, 129.0000 mm): Поле обозначения R20
+    @(165.7300 mm, 127.5200 mm): Прямоугольник от R20 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0286 mm)
+    Rule: 14_silk_clearance; warning
+    @(170.0000 mm, 139.0400 mm): Поле обозначения J4
+    @(171.0000 mm, 141.5000 mm): Окружность от REF** на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0652 mm)
+    Rule: 14_silk_clearance; warning
+    @(139.0000 mm, 110.0000 mm): Поле обозначения C24
+    @(139.6200 mm, 111.5500 mm): Сегмент от U6 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0652 mm)
+    Rule: 14_silk_clearance; warning
+    @(139.0000 mm, 110.0000 mm): Поле обозначения C24
+    @(139.6200 mm, 110.1500 mm): Сегмент от U6 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0727 mm)
+    Rule: 14_silk_clearance; warning
+    @(139.0000 mm, 110.0000 mm): Поле обозначения C24
+    @(138.2500 mm, 109.0000 mm): Сегмент от J3 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0572 mm)
+    Rule: 14_silk_clearance; warning
+    @(139.0000 mm, 110.0000 mm): Поле обозначения C24
+    @(138.2500 mm, 119.0000 mm): Сегмент от J3 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0548 mm)
+    Rule: 14_silk_clearance; warning
+    @(142.9400 mm, 99.0400 mm): Поле обозначения U7
+    @(142.2400 mm, 97.9900 mm): Сегмент от U7 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(150.0100 mm, 109.0251 mm): Поле обозначения C26
+    @(149.4800 mm, 108.7300 mm): Прямоугольник от C32 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(148.0100 mm, 109.0251 mm): Поле обозначения C27
+    @(149.4800 mm, 108.7300 mm): Прямоугольник от C32 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0548 mm)
+    Rule: 14_silk_clearance; warning
+    @(167.4300 mm, 110.0000 mm): Поле обозначения C6
+    @(166.7300 mm, 108.5200 mm): Прямоугольник от C6 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0548 mm)
+    Rule: 14_silk_clearance; warning
+    @(167.4300 mm, 114.0000 mm): Поле обозначения C9
+    @(166.7300 mm, 112.5200 mm): Прямоугольник от C9 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(154.0000 mm, 106.9200 mm): Поле обозначения J6
+    @(155.7700 mm, 106.3100 mm): Прямоугольник от J6 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0548 mm)
+    Rule: 14_silk_clearance; warning
+    @(158.0000 mm, 111.4300 mm): Поле обозначения C5
+    @(159.4800 mm, 110.7300 mm): Прямоугольник от C5 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0548 mm)
+    Rule: 14_silk_clearance; warning
+    @(170.4300 mm, 110.0000 mm): Поле обозначения C7
+    @(169.7300 mm, 108.5200 mm): Прямоугольник от C7 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(171.0000 mm, 102.8500 mm): Поле обозначения REF**
+    @(175.0475 mm, 103.2350 mm): Сегмент от SW2 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(162.7700 mm, 103.7000 mm): Поле обозначения J7
+    @(165.8100 mm, 103.0900 mm): Прямоугольник от J7 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0548 mm)
+    Rule: 14_silk_clearance; warning
+    @(164.5000 mm, 120.9000 mm): Поле обозначения D2
+    @(165.4000 mm, 120.2000 mm): Сегмент от D2 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(164.5000 mm, 120.9000 mm): Поле обозначения D2
+    @(161.5200 mm, 121.2700 mm): Прямоугольник от R11 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(163.0000 mm, 120.5700 mm): Поле обозначения R11
+    @(165.4000 mm, 120.2000 mm): Сегмент от D2 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0961 mm)
+    Rule: 14_silk_clearance; warning
+    @(163.0000 mm, 120.5700 mm): Поле обозначения R11
+    @(163.6000 mm, 120.2000 mm): Сегмент от D2 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0548 mm)
+    Rule: 14_silk_clearance; warning
+    @(163.4700 mm, 129.0000 mm): Поле обозначения R24
+    @(162.7700 mm, 127.5200 mm): Прямоугольник от R24 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0548 mm)
+    Rule: 14_silk_clearance; warning
+    @(157.4700 mm, 129.0000 mm): Поле обозначения R22
+    @(156.7700 mm, 127.5200 mm): Прямоугольник от R22 на F.Courtyard
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(126.3925 mm, 98.5250 mm): Поле обозначения SW4
+    @(126.3925 mm, 98.5250 mm): Текст посад. места SW4 (SW4)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0298 mm)
+    Rule: 14_silk_clearance; warning
+    @(125.6825 mm, 100.2250 mm): Сегмент от SW4 на F.Silkscreen
+    @(126.3925 mm, 98.5250 mm): Текст посад. места SW4 (SW4)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(130.5550 mm, 96.8050 mm): Сегмент от LED3 на F.Silkscreen
+    @(130.1024 mm, 98.5250 mm): Поле значения SW4 (NEXT)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(130.5550 mm, 98.2750 mm): Сегмент от LED3 на F.Silkscreen
+    @(130.1024 mm, 98.5250 mm): Поле значения SW4 (NEXT)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0148 mm)
+    Rule: 14_silk_clearance; warning
+    @(130.5550 mm, 98.2750 mm): Сегмент от LED3 на F.Silkscreen
+    @(132.0400 mm, 98.9700 mm): Поле значения LED3 (GREEN)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(135.5400 mm, 98.9700 mm): Поле обозначения R16
+    @(132.0400 mm, 98.9700 mm): Поле значения LED3 (GREEN)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(133.5500 mm, 93.1406 mm): Сегмент от C15 на F.Silkscreen
+    @(134.1000 mm, 89.0000 mm): Поле значения U5 (STM32H7A3RGT6)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(132.7750 mm, 102.5000 mm): Поле обозначения C31
+    @(132.7750 mm, 102.5700 mm): Поле значения C31 (2.2n)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(132.7750 mm, 105.5000 mm): Поле обозначения C30
+    @(132.7750 mm, 105.5700 mm): Поле значения C30 (2.2n)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0739 mm)
+    Rule: 14_silk_clearance; warning
+    @(148.0000 mm, 106.5000 mm): Поле обозначения C32
+    @(148.0000 mm, 106.5700 mm): Поле значения C32 (2.2u)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(131.0700 mm, 85.4736 mm): Поле обозначения C13
+    @(130.0624 mm, 82.9850 mm): Поле значения SW5 (MODE)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0874 mm)
+    Rule: 14_silk_clearance; warning
+    @(135.5000 mm, 83.0000 mm): Поле обозначения U5
+    @(134.1000 mm, 89.0000 mm): Поле значения U5 (STM32H7A3RGT6)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0909 mm)
+    Rule: 14_silk_clearance; warning
+    @(136.5400 mm, 79.0400 mm): Поле обозначения C18
+    @(136.5000 mm, 79.1100 mm): Поле значения C18 (100n)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0750 mm)
+    Rule: 14_silk_clearance; warning
+    @(131.0700 mm, 85.4736 mm): Поле обозначения C13
+    @(132.5400 mm, 87.0700 mm): Поле значения C20 (2.2u)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(126.3525 mm, 82.9850 mm): Поле обозначения SW5
+    @(126.3525 mm, 82.9850 mm): Текст посад. места SW5 (SW5)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0774 mm)
+    Rule: 14_silk_clearance; warning
+    @(125.6425 mm, 84.6850 mm): Сегмент от SW5 на F.Silkscreen
+    @(126.3525 mm, 82.9850 mm): Текст посад. места SW5 (SW5)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0366 mm)
+    Rule: 14_silk_clearance; warning
+    @(132.5400 mm, 89.9300 mm): Поле обозначения C20
+    @(134.1000 mm, 89.0000 mm): Поле значения U5 (STM32H7A3RGT6)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(140.5400 mm, 79.0400 mm): Поле обозначения C22
+    @(140.5000 mm, 79.1100 mm): Поле значения C22 (18p)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0678 mm)
+    Rule: 14_silk_clearance; warning
+    @(136.5000 mm, 74.5700 mm): Поле обозначения C10
+    @(126.0000 mm, 74.6500 mm): Поле значения REF** (MountingHole_2.2mm_M2)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0316 mm)
+    Rule: 14_silk_clearance; warning
+    @(132.2627 mm, 74.5225 mm): Сегмент от R13 на F.Silkscreen
+    @(126.0000 mm, 74.6500 mm): Поле значения REF** (MountingHole_2.2mm_M2)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(132.2627 mm, 74.5225 mm): Сегмент от R13 на F.Silkscreen
+    @(132.5000 mm, 74.5700 mm): Поле значения R14 (100k)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(132.7373 mm, 75.4775 mm): Сегмент от R14 на F.Silkscreen
+    @(132.5000 mm, 75.4300 mm): Поле значения R13 (100k)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(142.5000 mm, 107.0000 mm): Поле обозначения C25
+    @(142.4300 mm, 107.0000 mm): Поле значения C25 (100n)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(136.2750 mm, 105.5000 mm): Поле обозначения R18
+    @(136.2750 mm, 105.5700 mm): Поле значения R18 (470)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(136.2750 mm, 102.5000 mm): Поле обозначения R19
+    @(136.2750 mm, 102.5700 mm): Поле значения R19 (470)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(136.2750 mm, 102.5000 mm): Поле обозначения R19
+    @(138.1400 mm, 99.0400 mm): Поле значения U7 (USBLC6-2SC6)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(151.4700 mm, 85.5400 mm): Поле обозначения C16
+    @(151.5700 mm, 85.5000 mm): Поле значения FB1 (600R)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0855 mm)
+    Rule: 14_silk_clearance; warning
+    @(157.4600 mm, 85.4600 mm): Поле обозначения C17
+    @(157.3900 mm, 85.4600 mm): Поле значения C17 (1u)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(170.5675 mm, 83.4350 mm): Поле обозначения SW3
+    @(170.5675 mm, 83.4350 mm): Текст посад. места SW3 (SW3)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(165.4750 mm, 71.8925 mm): Поле обозначения SW6
+    @(165.4750 mm, 71.8925 mm): Текст посад. места SW6 (SW6)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0774 mm)
+    Rule: 14_silk_clearance; warning
+    @(163.7750 mm, 71.1825 mm): Сегмент от SW6 на F.Silkscreen
+    @(165.4750 mm, 71.8925 mm): Текст посад. места SW6 (SW6)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0731 mm)
+    Rule: 14_silk_clearance; warning
+    @(141.0700 mm, 72.8300 mm): Сегмент от J5 на F.Silkscreen
+    @(142.5400 mm, 73.0900 mm): Поле значения Y1 (25MHz)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(141.0700 mm, 72.8300 mm): Сегмент от J5 на F.Silkscreen
+    @(142.5400 mm, 73.0900 mm): Поле значения Y1 (25MHz)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0529 mm)
+    Rule: 14_silk_clearance; warning
+    @(143.5000 mm, 120.5000 mm): Поле обозначения R17
+    @(144.5700 mm, 120.5000 mm): Поле значения C34 (1u)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0894 mm)
+    Rule: 14_silk_clearance; warning
+    @(138.7250 mm, 135.0000 mm): Поле обозначения C2
+    @(138.7250 mm, 134.9300 mm): Поле значения C2 (10u)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(141.3000 mm, 138.1000 mm): Сегмент от J1 на F.Silkscreen
+    @(140.9300 mm, 138.0000 mm): Поле значения R1 (5.1k)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0910 mm)
+    Rule: 14_silk_clearance; warning
+    @(145.5000 mm, 128.4300 mm): Поле обозначения R3
+    @(145.5000 mm, 128.5700 mm): Поле значения R4 (1k)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(142.0000 mm, 128.5700 mm): Поле обозначения LED2
+    @(142.0000 mm, 128.4300 mm): Поле значения LED1 (RED)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0148 mm)
+    Rule: 14_silk_clearance; warning
+    @(140.5150 mm, 130.7350 mm): Сегмент от LED2 на F.Silkscreen
+    @(142.0000 mm, 131.4300 mm): Поле значения LED2 (GREEN)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0148 mm)
+    Rule: 14_silk_clearance; warning
+    @(140.5150 mm, 127.7350 mm): Сегмент от LED1 на F.Silkscreen
+    @(142.0000 mm, 128.4300 mm): Поле значения LED1 (RED)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0366 mm)
+    Rule: 14_silk_clearance; warning
+    @(169.4300 mm, 129.0000 mm): Поле обозначения R21
+    @(171.0000 mm, 130.5300 mm): Поле значения C36 (10u)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0193 mm)
+    Rule: 14_silk_clearance; warning
+    @(171.0000 mm, 133.3900 mm): Поле обозначения C36
+    @(171.0000 mm, 133.5300 mm): Поле значения C35 (100n)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(126.5000 mm, 121.9050 mm): Поле обозначения R5
+    @(126.5000 mm, 122.5700 mm): Поле значения C1 (10u)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(134.8600 mm, 119.9400 mm): Сегмент от U1 на F.Silkscreen
+    @(132.0000 mm, 120.0000 mm): Поле значения J3 (PJ-320D-4A)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0247 mm)
+    Rule: 14_silk_clearance; warning
+    @(130.7400 mm, 119.9400 mm): Сегмент от U1 на F.Silkscreen
+    @(132.0000 mm, 120.0000 mm): Поле значения J3 (PJ-320D-4A)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0247 mm)
+    Rule: 14_silk_clearance; warning
+    @(130.7400 mm, 120.0350 mm): Сегмент от U1 на F.Silkscreen
+    @(132.0000 mm, 120.0000 mm): Поле значения J3 (PJ-320D-4A)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0341 mm)
+    Rule: 14_silk_clearance; warning
+    @(130.2000 mm, 120.0300 mm): Полигон от U1 на F.Silkscreen
+    @(132.0000 mm, 120.0000 mm): Поле значения J3 (PJ-320D-4A)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(126.5000 mm, 125.4300 mm): Поле обозначения C1
+    @(126.1000 mm, 128.5000 mm): Поле значения Q1 (FS8205A)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0889 mm)
+    Rule: 14_silk_clearance; warning
+    @(125.5000 mm, 128.5000 mm): Поле обозначения Q1
+    @(126.1000 mm, 128.5000 mm): Поле значения Q1 (FS8205A)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(158.5125 mm, 119.3190 mm): Поле обозначения R12
+    @(157.0000 mm, 120.4000 mm): Поле значения D1 (SS14)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0529 mm)
+    Rule: 14_silk_clearance; warning
+    @(158.5125 mm, 119.3190 mm): Поле обозначения R12
+    @(158.5825 mm, 119.3190 mm): Поле значения R12 (100k)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0617 mm)
+    Rule: 14_silk_clearance; warning
+    @(158.5125 mm, 119.3190 mm): Поле обозначения R12
+    @(162.0000 mm, 117.4000 mm): Поле значения U4 (LP5907-3.3)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0176 mm)
+    Rule: 14_silk_clearance; warning
+    @(158.0000 mm, 116.4300 mm): Поле обозначения C8
+    @(162.0000 mm, 117.4000 mm): Поле значения U4 (LP5907-3.3)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(157.0000 mm, 125.5000 mm): Поле обозначения D1
+    @(157.0000 mm, 125.5000 mm): Текст посад. места D1 (D1)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(150.0000 mm, 118.5000 mm): Поле обозначения C29
+    @(149.4300 mm, 115.5000 mm): Поле значения C28 (100n)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0822 mm)
+    Rule: 14_silk_clearance; warning
+    @(149.4900 mm, 115.6406 mm): Сегмент от C29 на F.Silkscreen
+    @(149.4300 mm, 115.5000 mm): Поле значения C28 (100n)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0910 mm)
+    Rule: 14_silk_clearance; warning
+    @(160.4700 mm, 129.0000 mm): Поле обозначения R23
+    @(160.6100 mm, 129.0000 mm): Поле значения R24 (10k)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(160.4700 mm, 129.0000 mm): Поле обозначения R23
+    @(156.5950 mm, 127.8000 mm): Сегмент от J4 на F.Fab
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(166.4300 mm, 129.0000 mm): Поле обозначения R20
+    @(166.5700 mm, 129.0000 mm): Поле значения R21 (10k)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(166.4300 mm, 129.0000 mm): Поле обозначения R20
+    @(156.5950 mm, 127.8000 mm): Сегмент от J4 на F.Fab
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0758 mm)
+    Rule: 14_silk_clearance; warning
+    @(139.0000 mm, 110.0000 mm): Поле обозначения C24
+    @(138.8000 mm, 114.0000 mm): Поле значения U6 (PCM5102A)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(140.4900 mm, 107.1406 mm): Сегмент от C25 на F.Silkscreen
+    @(140.4300 mm, 107.0000 mm): Поле значения C24 (2.2u)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(142.9400 mm, 99.0400 mm): Поле обозначения U7
+    @(143.1100 mm, 98.5400 mm): Поле значения C19 (2.2u)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(148.5100 mm, 111.8845 mm): Сегмент от C27 на F.Silkscreen
+    @(148.5800 mm, 112.0251 mm): Поле значения C26 (100n)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0240 mm)
+    Rule: 14_silk_clearance; warning
+    @(148.0100 mm, 109.0251 mm): Поле обозначения C27
+    @(148.0000 mm, 108.0000 mm): Текст посад. места C32 (C32)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(148.0100 mm, 109.0251 mm): Поле обозначения C27
+    @(148.8000 mm, 108.4000 mm): Прямоугольник от C32 на F.Fab
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0667 mm)
+    Rule: 14_silk_clearance; warning
+    @(143.0000 mm, 114.0000 mm): Поле обозначения U6
+    @(143.0000 mm, 114.0000 mm): Текст посад. места U6 (U6)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0347 mm)
+    Rule: 14_silk_clearance; warning
+    @(146.3850 mm, 111.6900 mm): Сегмент от U6 на F.Silkscreen
+    @(146.5700 mm, 112.0251 mm): Поле значения C27 (2.2u)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(145.9300 mm, 110.1400 mm): Полигон от U6 на F.Silkscreen
+    @(144.5000 mm, 109.4300 mm): Поле значения C33 (2.2u)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0934 mm)
+    Rule: 14_silk_clearance; warning
+    @(167.4300 mm, 110.0000 mm): Поле обозначения C6
+    @(167.5700 mm, 110.0000 mm): Поле значения C7 (10u)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0563 mm)
+    Rule: 14_silk_clearance; warning
+    @(167.4300 mm, 110.0000 mm): Поле обозначения C6
+    @(171.0000 mm, 109.1500 mm): Поле значения REF** (MountingHole_2.2mm_M2)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(158.0000 mm, 111.4300 mm): Поле обозначения C5
+    @(162.0000 mm, 112.4000 mm): Поле значения U3 (ME6211C33)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(163.7400 mm, 116.9400 mm): Сегмент от D2 на F.Silkscreen
+    @(162.0000 mm, 117.4000 mm): Поле значения U4 (LP5907-3.3)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(163.7400 mm, 117.9400 mm): Сегмент от D2 на F.Silkscreen
+    @(162.0000 mm, 117.4000 mm): Поле значения U4 (LP5907-3.3)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0096 mm)
+    Rule: 14_silk_clearance; warning
+    @(162.0000 mm, 112.6000 mm): Поле обозначения U4
+    @(162.0000 mm, 112.4000 mm): Поле значения U3 (ME6211C33)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0348 mm)
+    Rule: 14_silk_clearance; warning
+    @(162.9100 mm, 109.6100 mm): Сегмент от U3 на F.Silkscreen
+    @(171.0000 mm, 109.1500 mm): Поле значения REF** (MountingHole_2.2mm_M2)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(162.9100 mm, 116.5100 mm): Сегмент от U4 на F.Silkscreen
+    @(164.5000 mm, 116.1000 mm): Поле значения D2 (BAT54C)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0607 mm)
+    Rule: 14_silk_clearance; warning
+    @(162.9100 mm, 116.5600 mm): Сегмент от U4 на F.Silkscreen
+    @(164.5000 mm, 116.1000 mm): Поле значения D2 (BAT54C)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(170.4300 mm, 110.0000 mm): Поле обозначения C7
+    @(171.0000 mm, 109.1500 mm): Поле значения REF** (MountingHole_2.2mm_M2)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(171.0000 mm, 102.8500 mm): Поле обозначения REF**
+    @(168.0475 mm, 102.1850 mm): Сегмент от SW2 на F.Fab
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(170.5675 mm, 98.4350 mm): Поле обозначения SW2
+    @(170.5675 mm, 98.4350 mm): Текст посад. места SW2 (SW2)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0298 mm)
+    Rule: 14_silk_clearance; warning
+    @(161.0900 mm, 108.4400 mm): Сегмент от U3 на F.Silkscreen
+    @(171.0000 mm, 109.1500 mm): Поле значения REF** (MountingHole_2.2mm_M2)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0217 mm)
+    Rule: 14_silk_clearance; warning
+    @(163.0000 mm, 120.5700 mm): Поле обозначения R11
+    @(164.8250 mm, 119.9500 mm): Полигон от D2 на F.Fab
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0852 mm)
+    Rule: 14_silk_clearance; warning
+    @(166.4300 mm, 129.0000 mm): Поле обозначения R20
+    @(167.0950 mm, 131.8000 mm): Сегмент от J4 на F.Fab
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(166.4300 mm, 129.0000 mm): Поле обозначения R20
+    @(166.5950 mm, 128.3000 mm): Дуга от J4 на F.Fab
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0715 mm)
+    Rule: 14_silk_clearance; warning
+    @(167.7500 mm, 123.4600 mm): Поле обозначения SW1
+    @(168.0562 mm, 123.4600 mm): Текст посад. места SW1 (SW1)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(163.4700 mm, 129.0000 mm): Поле обозначения R24
+    @(163.5700 mm, 129.0000 mm): Поле значения R20 (10k)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(163.4700 mm, 129.0000 mm): Поле обозначения R24
+    @(156.5950 mm, 127.8000 mm): Сегмент от J4 на F.Fab
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(157.4700 mm, 129.0000 mm): Поле обозначения R22
+    @(157.6100 mm, 129.0000 mm): Поле значения R23 (10k)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0036 mm)
+    Rule: 14_silk_clearance; warning
+    @(157.4700 mm, 129.0000 mm): Поле обозначения R22
+    @(156.5950 mm, 127.8000 mm): Сегмент от J4 на F.Fab
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0934 mm)
+    Rule: 14_silk_clearance; warning
+    @(163.0000 mm, 123.5700 mm): Поле обозначения R8
+    @(163.0000 mm, 123.4300 mm): Поле значения R11 (22k)
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(126.3925 mm, 98.5250 mm): Поле обозначения SW4
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0824 mm)
+    Rule: 14_silk_clearance; warning
+    @(128.5125 mm, 101.8650 mm): Сегмент от SW4 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0134 mm)
+    Rule: 14_silk_clearance; warning
+    @(128.5125 mm, 102.3850 mm): Сегмент от SW4 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(129.0225 mm, 102.3850 mm): Сегмент от SW4 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0742 mm)
+    Rule: 14_silk_clearance; warning
+    @(125.6825 mm, 100.2250 mm): Сегмент от SW4 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(123.8125 mm, 94.6650 mm): Сегмент от SW4 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(125.6825 mm, 95.1850 mm): Сегмент от SW4 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(125.6825 mm, 95.7250 mm): Сегмент от SW4 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0741 mm)
+    Rule: 14_silk_clearance; warning
+    @(123.8125 mm, 102.3850 mm): Сегмент от SW4 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(125.6825 mm, 101.8650 mm): Сегмент от SW4 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(125.6825 mm, 101.8650 mm): Сегмент от SW4 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0435 mm)
+    Rule: 14_silk_clearance; warning
+    @(128.5125 mm, 94.6650 mm): Сегмент от SW4 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0100 mm)
+    Rule: 14_silk_clearance; warning
+    @(128.5125 mm, 95.1850 mm): Сегмент от SW4 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(129.0225 mm, 95.1850 mm): Сегмент от SW4 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(131.6100 mm, 93.0000 mm): Поле обозначения C15
+    @(131.9350 mm, 93.5600 mm): Дорожка [GND] на F.Cu, длина 0.9546 mm
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(131.6100 mm, 93.0000 mm): Поле обозначения C15
+    @(131.2600 mm, 94.2350 mm): Дорожка [GND] на F.Cu, длина 0.0500 mm
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(131.6100 mm, 93.0000 mm): Поле обозначения C15
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0709 mm)
+    Rule: 14_silk_clearance; warning
+    @(131.6100 mm, 93.0000 mm): Поле обозначения C15
+    @(130.7600 mm, 93.3600 mm): Дорожка [/3. Микроконтроллер STM32H7A3RGT6/VCAP] на F.Cu, длина 0.2475 mm
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(131.6100 mm, 93.0000 mm): Поле обозначения C15
+    @(130.9934 mm, 87.9112 mm): Дорожка [/3. Микроконтроллер STM32H7A3RGT6/VCAP] на F.Cu, длина 5.1912 mm
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(132.5300 mm, 93.1406 mm): Сегмент от C15 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0654 mm)
+    Rule: 14_silk_clearance; warning
+    @(131.6100 mm, 93.0000 mm): Поле обозначения C15
+    @(132.2100 mm, 92.1100 mm): Дорожка [/3. Микроконтроллер STM32H7A3RGT6/BTN_NEXT] на F.Cu, длина 0.6250 mm
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0574 mm)
+    Rule: 14_silk_clearance; warning
+    @(131.6100 mm, 93.0000 mm): Поле обозначения C15
+    @(131.7100 mm, 92.6100 mm): Дорожка [/3. Микроконтроллер STM32H7A3RGT6/BTN_NEXT] на F.Cu, длина 0.7071 mm
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0536 mm)
+    Rule: 14_silk_clearance; warning
+    @(132.0400 mm, 96.1100 mm): Поле обозначения LED3
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(130.5550 mm, 96.8050 mm): Сегмент от LED3 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(130.5550 mm, 98.2750 mm): Сегмент от LED3 на F.Silkscreen
+    @(131.2525 mm, 97.5400 mm): Дорожка [GND] на F.Cu, длина 0.6000 mm
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(130.5550 mm, 98.2750 mm): Сегмент от LED3 на F.Silkscreen
+    @(131.2525 mm, 98.1400 mm): Перех. отв. [GND] на F.Cu - B.Cu
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(130.5550 mm, 98.2750 mm): Сегмент от LED3 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0150 mm)
+    Rule: 14_silk_clearance; warning
+    @(132.8400 mm, 96.8050 mm): Сегмент от LED3 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(135.5400 mm, 98.9700 mm): Поле обозначения R16
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(136.3900 mm, 94.1100 mm): Сегмент от U5 на F.Silkscreen
+    @(136.9017 mm, 93.1290 mm): Дорожка [/3. Микроконтроллер STM32H7A3RGT6/VCAP] на F.Cu, длина 1.5940 mm
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(133.5500 mm, 93.1406 mm): Сегмент от C15 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0827 mm)
+    Rule: 14_silk_clearance; warning
+    @(124.5000 mm, 108.0000 mm): Поле обозначения J3
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(125.5300 mm, 110.8300 mm): Сегмент от J3 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(125.5300 mm, 111.3800 mm): Сегмент от J3 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(123.5300 mm, 111.3800 mm): Сегмент от J3 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0705 mm)
+    Rule: 14_silk_clearance; warning
+    @(123.5300 mm, 116.6200 mm): Сегмент от J3 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(125.5300 mm, 116.6200 mm): Сегмент от J3 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(125.5300 mm, 117.1700 mm): Сегмент от J3 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(129.6500 mm, 110.8300 mm): Сегмент от J3 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(132.6500 mm, 110.8300 mm): Сегмент от J3 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(136.1500 mm, 117.1700 mm): Сегмент от J3 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(136.1500 mm, 117.1700 mm): Сегмент от J3 на F.Silkscreen
+    @(135.7625 mm, 119.5000 mm): Дорожка [VBUS] на F.Cu, длина 4.2542 mm
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(136.1500 mm, 118.5000 mm): Сегмент от J3 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(137.8700 mm, 110.8300 mm): Сегмент от J3 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(137.8700 mm, 110.8300 mm): Сегмент от J3 на F.Silkscreen
+    @(138.0199 mm, 113.2699 mm): Дорожка [DAC_XSMT] на F.Cu, длина 3.3838 mm
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(137.8700 mm, 110.8300 mm): Сегмент от J3 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(137.8700 mm, 110.8300 mm): Сегмент от J3 на F.Silkscreen
+    @(138.7298 mm, 113.9798 mm): Дорожка [DAC_XSMT] на F.Cu, длина 1.0040 mm
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(137.8700 mm, 110.8300 mm): Сегмент от J3 на F.Silkscreen
+    @(138.0199 mm, 113.2699 mm): Дорожка [DAC_XSMT] на F.Cu, длина 3.3838 mm
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(136.5123 mm, 107.5225 mm): Сегмент от R18 на F.Silkscreen
+    @(136.2502 mm, 108.1164 mm): Дорожка [DAC_XSMT] на F.Cu, длина 4.6179 mm
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0013 mm)
+    Rule: 14_silk_clearance; warning
+    @(132.9156 mm, 107.5100 mm): Сегмент от C30 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(132.7750 mm, 102.5000 mm): Поле обозначения C31
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0669 mm)
+    Rule: 14_silk_clearance; warning
+    @(132.9156 mm, 103.4900 mm): Сегмент от C31 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(132.9156 mm, 104.5100 mm): Сегмент от C31 на F.Silkscreen
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(132.7750 mm, 105.5000 mm): Поле обозначения C30
+    @(123.4600 mm, 68.9600 mm): Зона 'gnd' [GND] на F.Cu, приоритет 0
+[silk_overlap]: Зазор шелкографии (правило '14_silk_clearance' зазор 0.1000 mm; текущий 0.0000 mm)
+    Rule: 14_silk_clearance; warning
+    @(132.7750 mm, 105.5000 mm): Поле обозначения C30
+    @(130.5000 mm, 105.5000 mm): Дорожка [/4. ЦАП PCM5102A и выход на наушники/AOUT_R] на F.Cu, длина 2.5000 mm
+
+** Found 0 unconnected pads **
+
+** Found 7 Footprint errors **
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(126.0000 mm, 71.5000 mm): Посад. место REF**
+    @(171.0000 mm, 141.5000 mm): Посад. место REF**
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(126.0000 mm, 141.5000 mm): Посад. место REF**
+    @(171.0000 mm, 141.5000 mm): Посад. место REF**
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(171.0000 mm, 106.0000 mm): Посад. место REF**
+    @(171.0000 mm, 141.5000 mm): Посад. место REF**
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(171.0000 mm, 141.5000 mm): Посад. место REF**
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(126.0000 mm, 71.5000 mm): Посад. место REF**
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(126.0000 mm, 141.5000 mm): Посад. место REF**
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(171.0000 mm, 106.0000 mm): Посад. место REF**
+
+** Ignored checks **
+    - Creepage violation
+    - Hole size out of range
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

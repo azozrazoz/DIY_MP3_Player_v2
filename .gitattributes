@@ -1,0 +1,4 @@
+*.gbr        linguist-generated=true
+*.drl        linguist-generated=true
+*.gbrjob     linguist-generated=true
+docs/schematic/*.svg linguist-generated=true

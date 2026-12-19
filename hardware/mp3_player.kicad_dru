@@ -1,0 +1,45 @@
+(version 1)
+(rule "01_clearance_general"
+	(constraint clearance (min 0.2mm))
+)
+(rule "02_clearance_zone"
+	(constraint clearance (min 0.2mm))
+	(condition "A.Type == 'Zone' || B.Type == 'Zone'")
+)
+(rule "03_track_width_signal"
+	(condition "A.Type == 'Track'")
+	(constraint track_width (min 0.2mm))
+)
+(rule "04_track_width_usb"
+	(condition "A.Type == 'Track' && A.hasNetclass('USB')")
+	(constraint track_width (min 0.25mm))
+)
+(rule "05_track_width_3v3"
+	(condition "A.Type == 'Track' && A.hasNetclass('Power3V3')")
+	(constraint track_width (min 0.3mm))
+)
+(rule "06_track_width_power"
+	(condition "A.Type == 'Track' && A.hasNetclass('Power')")
+	(constraint track_width (min 0.4mm))
+)
+(rule "08_via_annular"
+	(condition "A.Type == 'Via'")
+	(constraint annular_width (min 0.15mm))
+)
+(rule "10_hole_to_hole"
+	(constraint hole_to_hole (min 0.25mm))
+)
+(rule "11_hole_clearance"
+	(constraint hole_clearance (min 0.2mm))
+)
+(rule "12_edge_copper"
+	(constraint edge_clearance (min 0.2mm))
+	(condition "A.Type == 'Track' || A.Type == 'Via' || A.Type == 'Zone'")
+)
+(rule "13_edge_pads"
+	(condition "A.Type == 'Pad'")
+	(constraint edge_clearance (min 0mm))
+)
+(rule "14_silk_clearance"
+	(constraint silk_clearance (min 0.1mm))
+)
