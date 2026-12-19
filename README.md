@@ -226,7 +226,7 @@
 
 ```text
 .
-├── hardware/                 # проект KiCad 10 — открывать mp3_player.kicad_pro
+├── hardware/                 # проект KiCad 10
 │   ├── mp3_player.kicad_pro
 │   ├── mp3_player.kicad_sch  # корневой лист
 │   ├── charger · power · mcu · audio · io .kicad_sch
@@ -234,9 +234,9 @@
 │   ├── mp3_player.kicad_dru  # собственные правила DRC
 │   └── mp3.kicad_sym         # символы проекта
 ├── production/
-│   ├── mp3_player_gerber.zip # всё для изготовления платы
+│   ├── mp3_player_gerber.zip # для заказа платы
 │   ├── gerber/               # Gerber X2 + Excellon
-│   ├── assembly/             # BOM и CPL для JLCPCB, исходный .pos из KiCad
+│   ├── assembly/             # BOM и CPL для JLCPCB
 │   └── drc_report.rpt
 └── docs/
     ├── schematic/            # схема: PDF и SVG по листам

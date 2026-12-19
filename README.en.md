@@ -226,7 +226,7 @@ Flash with an ST‑Link over SWD (J6) or via the ST bootloader over USB: hold BO
 
 ```text
 .
-├── hardware/                 # KiCad 10 project — open mp3_player.kicad_pro
+├── hardware/                 # KiCad 10 project
 │   ├── mp3_player.kicad_pro
 │   ├── mp3_player.kicad_sch  # root sheet
 │   ├── charger · power · mcu · audio · io .kicad_sch
@@ -234,9 +234,9 @@ Flash with an ST‑Link over SWD (J6) or via the ST bootloader over USB: hold BO
 │   ├── mp3_player.kicad_dru  # custom DRC rules
 │   └── mp3.kicad_sym         # project symbols
 ├── production/
-│   ├── mp3_player_gerber.zip # everything the fab needs
+│   ├── mp3_player_gerber.zip # upload to the fab
 │   ├── gerber/               # Gerber X2 + Excellon
-│   ├── assembly/             # JLCPCB BOM & CPL, raw KiCad .pos
+│   ├── assembly/             # JLCPCB BOM & CPL
 │   └── drc_report.rpt
 └── docs/
     ├── schematic/            # PDF + per-sheet SVG
