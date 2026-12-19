@@ -69,50 +69,15 @@
 
 ## Архитектура
 
-```mermaid
-flowchart LR
-    subgraph PWR["Питание"]
-        direction TB
-        USB["USB-C · J1"]
-        CHG["TP4056<br/>зарядка ~580 мА"]
-        BAT["Li-ion 3.7 В<br/>JST PH 2.0"]
-        PROT["DW01A + FS8205A<br/>защита"]
-        PATH["SS14 + AO3401A<br/>шина VSYS"]
-        PSW["MSK12C02<br/>выключатель"]
-        LDO1["ME6211<br/>+3V3 цифра"]
-        LDO2["LP5907<br/>+3.3VA аналог"]
-    end
-
-    MCU["STM32H7A3RGT6<br/>Cortex-M7 · 280 МГц"]
-    ESD["USBLC6-2SC6<br/>защита ESD"]
-    DAC["PCM5102A<br/>32 бит · 2.1 Vrms"]
-    JACK["Гнездо 3.5 мм"]
-    SD["microSD<br/>SDMMC 4-bit"]
-    LCD["ST7735 0.96″<br/>80×160"]
-    BTN["Кнопки<br/>Prev · Play · Next · Mode"]
-    SWD["SWD · J6"]
-
-    USB -->|VBUS| CHG --> BAT
-    PROT --- BAT
-    USB -->|VBUS| PATH
-    BAT --> PATH
-    PATH -->|VSYS| LDO1 & LDO2
-    PSW -.->|EN| LDO1 & LDO2
-    LDO1 --> MCU
-    LDO2 --> DAC
-    USB <-->|D+ / D−| ESD <--> MCU
-    MCU -->|I2S2| DAC --> JACK
-    MCU <-->|SDMMC1| SD
-    MCU -->|SPI1 + PWM| LCD
-    BTN --> MCU
-    SWD <--> MCU
-```
+<p align="center">
+  <img src="docs/images/block_diagram.png" alt="Блок‑схема: питание, ядро, периферия" width="100%">
+</p>
 
 Выключатель коммутирует не ток аккумулятора, а только линии EN стабилизаторов. Когда USB подключён, система питается от VBUS через диод SS14, а P‑MOSFET AO3401A отключает аккумулятор от шины VSYS.
 
 ## Характеристики
 
-| | |
+| Параметр | Значение |
 |---|---|
 | **Процессор** | STM32H7A3RGT6, Arm Cortex‑M7 до 280 МГц, 1 МБ flash, 1.4 МБ RAM, LQFP‑64 |
 | **ЦАП** | PCM5102A: 2 канала, 16/24/32 бит, 8–384 кГц, I2S |

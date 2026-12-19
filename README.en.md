@@ -69,50 +69,15 @@ Renders come from the KiCad 10 3D viewer (ray tracing) using the files in this r
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    subgraph PWR["Power"]
-        direction TB
-        USB["USB-C · J1"]
-        CHG["TP4056<br/>~580 mA charger"]
-        BAT["Li-ion 3.7 V<br/>JST PH 2.0"]
-        PROT["DW01A + FS8205A<br/>protection"]
-        PATH["SS14 + AO3401A<br/>VSYS rail"]
-        PSW["MSK12C02<br/>power switch"]
-        LDO1["ME6211<br/>+3V3 digital"]
-        LDO2["LP5907<br/>+3.3VA analog"]
-    end
-
-    MCU["STM32H7A3RGT6<br/>Cortex-M7 · 280 MHz"]
-    ESD["USBLC6-2SC6<br/>ESD protection"]
-    DAC["PCM5102A<br/>32-bit · 2.1 Vrms"]
-    JACK["3.5 mm jack"]
-    SD["microSD<br/>SDMMC 4-bit"]
-    LCD["ST7735 0.96″<br/>80×160"]
-    BTN["Buttons<br/>Prev · Play · Next · Mode"]
-    SWD["SWD · J6"]
-
-    USB -->|VBUS| CHG --> BAT
-    PROT --- BAT
-    USB -->|VBUS| PATH
-    BAT --> PATH
-    PATH -->|VSYS| LDO1 & LDO2
-    PSW -.->|EN| LDO1 & LDO2
-    LDO1 --> MCU
-    LDO2 --> DAC
-    USB <-->|D+ / D−| ESD <--> MCU
-    MCU -->|I2S2| DAC --> JACK
-    MCU <-->|SDMMC1| SD
-    MCU -->|SPI1 + PWM| LCD
-    BTN --> MCU
-    SWD <--> MCU
-```
+<p align="center">
+  <img src="docs/images/block_diagram_en.png" alt="Block diagram: power, core, peripherals" width="100%">
+</p>
 
 The power switch doesn't carry battery current — it only drives the regulators' EN lines. With USB plugged in, the system runs from VBUS through the SS14 diode while the AO3401A P‑MOSFET disconnects the battery from VSYS.
 
 ## Specifications
 
-| | |
+| Parameter | Value |
 |---|---|
 | **MCU** | STM32H7A3RGT6, Arm Cortex‑M7 up to 280 MHz, 1 MB flash, 1.4 MB RAM, LQFP‑64 |
 | **DAC** | PCM5102A: 2 channels, 16/24/32‑bit, 8–384 kHz, I2S |
